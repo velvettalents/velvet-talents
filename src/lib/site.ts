@@ -2,7 +2,7 @@ export const site = {
   name: "Velvet Talents",
   legalName: "Velvet Talents Unipessoal, Lda",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://velvet-talents.com",
-  email: "velvet.talents@gmail.com",
+  email: "info@velvet-talents.com",
   phones: [
     { display: "+351 917 732 414", href: "tel:+351917732414" },
   ],
