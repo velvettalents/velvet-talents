@@ -38,8 +38,8 @@ export default async function AboutPage() {
             <p className="mt-4 text-sm text-ink-muted">{t.valuesText}</p>
           </div>
         </div>
-        <div className="relative aspect-[3/4] overflow-hidden bg-cream lg:sticky lg:top-24 lg:self-start">
-          <Image src="/images/site/workshop.jpg" alt={site.legalName} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover object-[50%_70%]" />
+        <div className="relative aspect-[4/3] overflow-hidden bg-cream lg:sticky lg:top-24 lg:self-start">
+          <Image src="/images/site/workshop.webp" alt={site.legalName} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover object-center" />
         </div>
       </section>
     </>
