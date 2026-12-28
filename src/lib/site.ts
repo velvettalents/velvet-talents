@@ -5,7 +5,6 @@ export const site = {
   email: "velvet.talents@gmail.com",
   phones: [
     { display: "+351 917 732 414", href: "tel:+351917732414" },
-    { display: "+351 912 333 331", href: "tel:+351912333331" },
   ],
   whatsapp: "https://wa.me/351917732414",
   address: {

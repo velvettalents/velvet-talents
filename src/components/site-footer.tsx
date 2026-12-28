@@ -49,11 +49,9 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
               {site.address.postalCode} {site.address.city}
             </p>
             <p>
-              {site.phones.map((phone) => (
-                <a key={phone.href} href={phone.href} className="block hover:text-white">
-                  {phone.display}
-                </a>
-              ))}
+              <a href={site.phones[0].href} className="block hover:text-white">
+                {site.phones[0].display}
+              </a>
               <span className="text-xs text-white/50">({dict.contact.phoneNote})</span>
             </p>
             <p>
